@@ -1,8 +1,7 @@
 
 # Hi, I'm Aisyah Syafiqah !
 
-🎓 Computer Science Student (Mobile Computing)
-📍 Universiti Malaysia Terengganu (UMT)
+Computer Science Student (Mobile Computing), Universiti Malaysia Terengganu (UMT)
 
 ## About Me
 
